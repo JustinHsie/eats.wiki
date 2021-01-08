@@ -1,5 +1,23 @@
 Welcome to the eats wiki!
 
+## Features
+
+### Core functionality  
+A user can:
+
+- Search for a location (ex: restaurant) and save it to a list
+- Use their current location/enter a location to get the closest restaurants on the list
+- Get directions/map to the restaurants
+
+### Additional features  
+A user can:
+
+- Create multiple lists and conduct search in a specific list
+- Customize title, description, and personal rating when saving a restaurant
+- Share lists with other users (by clicking 'share' and searching for the user they want to share with, they can request to 'send' it to them. The other user can then 'accept' the list and it will be imported into their account)
+- Import lists from other users
+- Comment on/interact with other users' lists
+
 ## User workflow
 
 Homepage: https://wireframe.cc/Dkd1Tx  

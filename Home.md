@@ -21,18 +21,33 @@ A user can:
 ## User workflow
 
 Homepage: https://wireframe.cc/Dkd1Tx  
-- GET "/eats/"  
+- "/"  
 
 Find Near Me: https://wireframe.cc/eww3sq  
-- GET "/eats/find"  
+- "/search"  
+
+View all lists:   
+- "/"
+
+Create new list:  
+- "/lists/new"
 
 View a List: https://wireframe.cc/kbF8ew  
-- POST "/eats/list/new" 
-- GET "/eats/list/:id"  
+- "/lists/:id"  
+
+Edit a List:  
+- "/lists/:id/edit"
  
 Add new place: https://wireframe.cc/vyaj69   
-- POST "/eats/list/:id/place/new"  
-- GET "/eats/list/:id"/place/:id or "/eats/place/:id"
+- "places/new" 
+
+View a Place:  
+- "/places/:id"
+
+View all places:  
+- "/places"
+
+ 
 
 ## Models
 
@@ -42,7 +57,7 @@ Add new place: https://wireframe.cc/vyaj69
 
 ## UI Framework
 
-TBD  
+Material UI  
 
 ## APIs
 ### Google Maps

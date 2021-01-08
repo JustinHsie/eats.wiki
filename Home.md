@@ -34,6 +34,12 @@ Add new place: https://wireframe.cc/vyaj69
 - POST "/eats/list/:id/place/new"  
 - GET "/eats/list/:id"/place/:id or "/eats/place/:id"
 
+## Models
+
+- User (lists, restaurants)
+- Restaurant (location, notes, personal rating)
+- Lists of Restaurants (restaurants, comments)
+
 ## UI Framework
 
 TBD  

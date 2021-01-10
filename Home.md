@@ -57,7 +57,8 @@ View all places:
 
 ## UI Framework
 
-Material UI  
+React-Admin using Material UI  
+https://github.com/marmelab/react-admin/tree/master 
 
 ## APIs
 ### Google Maps

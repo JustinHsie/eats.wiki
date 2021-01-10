@@ -1,4 +1,7 @@
-Welcome to the eats wiki!
+Welcome to the eats wiki!  
+
+## App 
+https://immense-peak-26369.herokuapp.com/
 
 ## Features
 

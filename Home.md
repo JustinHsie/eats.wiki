@@ -60,8 +60,8 @@ View all places:
 
 ## UI Framework
 
-React-Admin using Material UI  
-https://github.com/marmelab/react-admin/tree/master 
+PrimeReact  
+https://www.primefaces.org/primereact/showcase/#/
 
 ## APIs
 ### Google Maps

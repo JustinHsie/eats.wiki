@@ -27,7 +27,7 @@ Homepage: https://wireframe.cc/Dkd1Tx
 - "/"  
 
 Find Near Me: https://wireframe.cc/eww3sq  
-- "/search"  
+- "/find"  
 
 View all lists:   
 - "/"

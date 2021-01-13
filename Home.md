@@ -1,7 +1,8 @@
 Welcome to the eats wiki!  
 
 ## App 
-https://immense-peak-26369.herokuapp.com/
+Production: https://eats-nearby.herokuapp.com/  
+Dev: https://eats-nearby-dev.herokuapp.com/
 
 ## Features
 

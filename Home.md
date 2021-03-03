@@ -18,6 +18,8 @@ A user can:
 
 - Create multiple lists and conduct search in a specific list
 - Customize title, description, and personal rating when saving a restaurant
+
+### In development
 - Share lists with other users (by clicking 'share' and searching for the user they want to share with, they can request to 'send' it to them. The other user can then 'accept' the list and it will be imported into their account)
 - Import lists from other users
 - Comment on/interact with other users' lists
